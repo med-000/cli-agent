@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REN TAKAHASHI — Product & Systems Engineer</title>
+  <meta name="description" content="プロダクト開発・AIシステム設計・高負荷バックエンド構築を手掛けるソフトウェアエンジニアのポートフォリオ＆相談窓口。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">RT</span>
+        <span class="brand-text">
+          <span class="brand-name">Ren Takahashi</span>
+          <span class="brand-role" data-i18n="header.role">Product &amp; Systems Engineer</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#works" data-i18n="nav.works">Works</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#writing" data-i18n="nav.writing">Notes</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="cmdk-trigger" class="btn-ghost btn-sm" type="button" title="Quick Command Palette (⌘K)">
+          <span class="mono">⌘K</span>
+        </button>
+        <button id="lang-toggle" class="btn-ghost btn-sm" type="button" aria-label="Switch Language">
+          <span id="lang-label">EN</span>
+        </button>
+        <a href="#contact" class="btn-primary btn-sm" data-i18n="nav.cta">相談する</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.status">2026 Q4 新規プロジェクト・技術顧問 受付中</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n-html="hero.title">
+            アイデアを、<br />
+            <span class="gradient-text">速く・壊れない</span><br />
+            プロダクトへ。
+          </h1>
+
+          <p class="hero-desc" data-i18n="hero.desc">
+            0→1のSaaS立ち上げから、AIエージェント基盤・高トラフィックAPIの最適化まで。設計・実装・デザインエンジニアリングを一気通貫で担う独立ソフトウェアエンジニアです。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn-primary" data-i18n="hero.ctaPrimary">プロジェクトを相談する</a>
+            <a href="#works" class="btn-secondary" data-i18n="hero.ctaSecondary">実績を見る</a>
+            <button id="copy-email-hero" class="btn-ghost mono" type="button" data-copy="hello@rentakahashi.dev">
+              hello@rentakahashi.dev
+            </button>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt data-i18n="hero.m1Label">実務経験</dt>
+              <dd class="mono">8+ yrs</dd>
+            </div>
+            <div class="metric-item">
+              <dt data-i18n="hero.m2Label">リリース支援</dt>
+              <dd class="mono">24+ apps</dd>
+            </div>
+            <div class="metric-item">
+              <dt data-i18n="hero.m3Label">平均レスポンス目標</dt>
+              <dd class="mono">&lt; 50ms p95</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="hero-terminal-wrap reveal">
+          <div class="terminal-card" role="region" aria-label="Interactive Engineer Profile Terminal">
+            <div class="terminal-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-title mono">ren@tokyo — zsh</span>
+              <span class="terminal-badge mono">interactive</span>
+            </div>
+
+            <div class="terminal-tabs" role="tablist" aria-label="Terminal Commands">
+              <button class="term-tab active mono" role="tab" aria-selected="true" data-cmd="whoami">whoami</button>
+              <button class="term-tab mono" role="tab" aria-selected="false" data-cmd="capabilities">capabilities</button>
+              <button class="term-tab mono" role="tab" aria-selected="false" data-cmd="metrics">metrics</button>
+              <button class="term-tab mono" role="tab" aria-selected="false" data-cmd="availability">availability</button>
+            </div>
+
+            <div class="terminal-body mono" id="terminal-output" aria-live="polite">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="terminal-footer">
+              <span class="mono muted" data-i18n="terminal.hint">コマンドをクリックして詳細を切り替え / ⌘K で検索</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Focus Strip -->
+    <section class="strip-section">
+      <div class="container strip-inner">
+        <span class="strip-label mono" data-i18n="strip.label">CORE FOCUS AREAS</span>
+        <div class="strip-items mono">
+          <span>TypeScript / Next.js</span>
+          <span>Go / Rust APIs</span>
+          <span>LLM &amp; Agentic Systems</span>
+          <span>PostgreSQL / Redis</span>
+          <span>Design Systems</span>
+          <span>Kubernetes / Edge</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow mono">01 / SERVICES</span>
+        <h2 class="section-title" data-i18n="services.title">提供できる価値</h2>
+        <p class="section-subtitle" data-i18n="services.subtitle">
+          事業フェーズやチームの課題に合わせて、実装と設計の両面から最短距離で成果につなげます。
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="card service-card reveal">
+          <div class="card-top">
+            <span class="card-index mono">01</span>
+            <span class="tag" data-i18n="services.s1Tag">0→1 開発</span>
+          </div>
+          <h3 data-i18n="services.s1Title">MVP / プロダクト高速立ち上げ</h3>
+          <p data-i18n="services.s1Desc">
+            要件整理からUI設計、フロントエンド・バックエンド実装、デプロイ基盤構築までを一貫して担当。数週間で検証可能なプロダクトを届けます。
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="services.s1B1">Next.js / TypeScript による洗練されたUI</li>
+            <li data-i18n="services.s1B2">拡張しやすいDBスキーマ・API設計</li>
+            <li data-i18n="services.s1B3">CI/CD・監視・エラー通知の初期整備</li>
+          </ul>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-top">
+            <span class="card-index mono">02</span>
+            <span class="tag" data-i18n="services.s2Tag">AI / 自動化</span>
+          </div>
+          <h3 data-i18n="services.s2Title">AIエージェント・LLM基盤構築</h3>
+          <p data-i18n="services.s2Desc">
+            単なるチャットUIに留まらない、ツール連携・RAG検索・評価パイプラインを備えた実運用レベルのAI機能をプロダクトに組み込みます。
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="services.s2B1">構造化出力・ワークフローオーケストレーション</li>
+            <li data-i18n="services.s2B2">ハイブリッド検索・コンテキスト最適化</li>
+            <li data-i18n="services.s2B3">レイテンシ削減・コスト計測とガードレール</li>
+          </ul>
+        </article>
+
+        <article class="card service-card reveal">
+          <div class="card-top">
+            <span class="card-index mono">03</span>
+            <span class="tag" data-i18n="services.s3Tag">改善・顧問</span>
+          </div>
+          <h3 data-i18n="services.s3Title">技術顧問 / パフォーマンス改善</h3>
+          <p data-i18n="services.s3Desc">
+            ボトルネック調査、技術負債の解消、開発生産性向上のためのアーキテクチャレビューや設計支援を週1〜伴走で行います。
+          </p>
+          <ul class="bullet-list">
+            <li data-i18n="services.s3B1">API・DBクエリのプロファイリングと高速化</li>
+            <li data-i18n="services.s3B2">コードレビュー・テスト戦略の策定</li>
+            <li data-i18n="services.s3B3">採用技術選定・エンジニアリング組織支援</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Works -->
+    <section id="works" class="section container">
+      <div class="section-head-row reveal">
+        <div>
+          <span class="eyebrow mono">02 / SELECTED WORKS</span>
+          <h2 class="section-title" data-i18n="works.title">代表的なプロジェクト</h2>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Filter Works">
+          <button class="filter-btn active" data-filter="all" data-i18n="works.filterAll">All</button>
+          <button class="filter-btn" data-filter="ai">AI / Agent</button>
+          <button class="filter-btn" data-filter="systems">Systems</button>
+          <button class="filter-btn" data-filter="frontend">Product UI</button>
+        </div>
+      </div>
+
+      <div class="works-grid" id="works-grid">
+        <!-- Rendered by app.js -->
+      </div>
+    </section>
+
+    <!-- Tech Stack & Philosophy -->
+    <section id="stack" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow mono">03 / ENGINEERING STACK</span>
+        <h2 class="section-title" data-i18n="stack.title">技術スタックと開発哲学</h2>
+      </div>
+
+      <div class="stack-layout">
+        <div class="card philosophy-card reveal">
+          <h3 data-i18n="stack.philTitle">「シンプルさ」が最速のデリバリーを生む</h3>
+          <p data-i18n="stack.philDesc">
+            過剰な抽象化や流行だけの技術選定は避け、チームが3年後も自信を持って変更できるコードベースを重視しています。計測に基づくパフォーマンス最適化と、使っていて気持ちの良いUIの細部まで妥協しません。
+          </p>
+          <div class="principles">
+            <div class="principle">
+              <span class="mono accent">01</span>
+              <div>
+                <strong data-i18n="stack.p1Title">Type-safe End-to-End</strong>
+                <p data-i18n="stack.p1Desc">スキーマ駆動開発でフロント〜DBの境界バグを未然に防止</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="mono accent">02</span>
+              <div>
+                <strong data-i18n="stack.p2Title">Measure Before Optimizing</strong>
+                <p data-i18n="stack.p2Desc">トレースと実測メトリクスを起点にボトルネックを特定</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="mono accent">03</span>
+              <div>
+                <strong data-i18n="stack.p3Title">Design Engineering</strong>
+                <p data-i18n="stack.p3Desc">60fpsのインタラクションとアクセシビリティを標準装備</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-categories reveal">
+          <div class="card stack-box">
+            <span class="stack-cat mono">FRONTEND &amp; UI</span>
+            <div class="chip-wrap">
+              <span class="chip">TypeScript</span>
+              <span class="chip">React / Next.js</span>
+              <span class="chip">Tailwind CSS</span>
+              <span class="chip">WebGL / Canvas</span>
+              <span class="chip">Playwright</span>
+            </div>
+          </div>
+          <div class="card stack-box">
+            <span class="stack-cat mono">BACKEND &amp; DATA</span>
+            <div class="chip-wrap">
+              <span class="chip">Go</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Rust</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Redis</span>
+              <span class="chip">GraphQL / gRPC</span>
+            </div>
+          </div>
+          <div class="card stack-box">
+            <span class="stack-cat mono">AI &amp; INFRASTRUCTURE</span>
+            <div class="chip-wrap">
+              <span class="chip">OpenAI / Gemini / Claude</span>
+              <span class="chip">pgvector</span>
+              <span class="chip">Docker / K8s</span>
+              <span class="chip">Terraform</span>
+              <span class="chip">OpenTelemetry</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Notes / Experience -->
+    <section id="writing" class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow mono">04 / WRITING &amp; EXPERIENCE</span>
+        <h2 class="section-title" data-i18n="writing.title">発信とこれまでの歩み</h2>
+      </div>
+
+      <div class="split-two">
+        <div class="card reveal">
+          <h3 class="sub-heading mono" data-i18n="writing.notesHead">RECENT TECH NOTES</h3>
+          <div class="notes-list" id="notes-list">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <h3 class="sub-heading mono" data-i18n="writing.expHead">EXPERIENCE TIMELINE</h3>
+          <div class="timeline" id="timeline-list">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-card card reveal">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="eyebrow mono">05 / CONTACT</span>
+            <h2 class="section-title" data-i18n="contact.title">お気軽にご相談ください</h2>
+            <p class="section-subtitle" data-i18n="contact.desc">
+              「まだ仕様が固まっていない」「既存システムの相談をしたい」段階でも歓迎です。通常24時間以内にご返信します。
+            </p>
+
+            <div class="direct-links">
+              <button class="contact-link-btn" type="button" data-copy="hello@rentakahashi.dev">
+                <span class="mono label">Email</span>
+                <span class="value">hello@rentakahashi.dev</span>
+                <span class="copy-hint mono" data-i18n="contact.copy">Copy</span>
+              </button>
+              <a class="contact-link-btn" href="https://github.com" target="_blank" rel="noreferrer">
+                <span class="mono label">GitHub</span>
+                <span class="value">@rentakahashi</span>
+                <span class="copy-hint mono">↗</span>
+              </a>
+              <a class="contact-link-btn" href="https://x.com" target="_blank" rel="noreferrer">
+                <span class="mono label">X / Twitter</span>
+                <span class="value">@ren_eng</span>
+                <span class="copy-hint mono">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form id="inquiry-form" class="inquiry-form" novalidate>
+            <div class="form-group">
+              <label data-i18n="contact.scopeLabel">ご相談内容</label>
+              <div class="scope-pills" id="scope-pills">
+                <button type="button" class="scope-pill active" data-scope="新規プロダクト開発" data-i18n="contact.sc1">新規プロダクト開発</button>
+                <button type="button" class="scope-pill" data-scope="AI機能 / エージェント導入" data-i18n="contact.sc2">AI機能導入</button>
+                <button type="button" class="scope-pill" data-scope="技術顧問 / レビュー" data-i18n="contact.sc3">技術顧問</button>
+                <button type="button" class="scope-pill" data-scope="高速化 / 改善" data-i18n="contact.sc4">高速化・改善</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name-input" data-i18n="contact.nameLabel">お名前</label>
+                <input id="name-input" name="name" type="text" required placeholder="山田 太郎" />
+              </div>
+              <div class="form-group">
+                <label for="email-input" data-i18n="contact.emailLabel">メールアドレス</label>
+                <input id="email-input" name="email" type="email" required placeholder="you@company.com" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message-input" data-i18n="contact.msgLabel">概要・スケジュール感</label>
+              <textarea id="message-input" name="message" rows="4" required placeholder="例: 来月からAIを活用したSaaSのMVP開発を検討しています。"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary full-width" data-i18n="contact.submit">
+              相談内容を作成する
+            </button>
+            <p class="form-note mono" id="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p class="mono">© 2026 Ren Takahashi. Crafted with clean HTML, CSS &amp; Vanilla JS.</p>
+    <a href="#top" class="mono muted" data-i18n="footer.top">Back to top ↑</a>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <span id="modal-category" class="tag mono"></span>
+        <button id="modal-close" class="btn-ghost btn-sm" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-summary" class="modal-summary"></p>
+
+      <div class="modal-sections">
+        <div>
+          <h4 class="mono" data-i18n="modal.challenge">CHALLENGE &amp; ARCHITECTURE</h4>
+          <p id="modal-detail"></p>
+        </div>
+        <div>
+          <h4 class="mono" data-i18n="modal.impact">MEASURED IMPACT</h4>
+          <p id="modal-impact" class="impact-highlight"></p>
+        </div>
+        <div>
+          <h4 class="mono" data-i18n="modal.stack">TECH STACK</h4>
+          <div id="modal-tags" class="chip-wrap"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette (⌘K) -->
+  <div id="cmdk-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Quick Navigation">
+    <div class="cmdk-card">
+      <div class="cmdk-input-wrap">
+        <span class="mono muted">&gt;</span>
+        <input id="cmdk-input" type="text" autocomplete="off" placeholder="Jump to section, copy email, switch language..." />
+        <span class="mono esc-badge">ESC</span>
+      </div>
+      <ul id="cmdk-list" class="cmdk-list"></ul>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

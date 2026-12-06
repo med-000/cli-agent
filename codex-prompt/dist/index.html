@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="エンジニア、佐藤レンのポートフォリオ。Webアプリ、API、運用基盤の制作例。">
+<title>REN SATO — エンジニアポートフォリオ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="shell top">
+  <a class="brand" href="#home"><span class="mark">&gt;_</span> ren<span class="accent">.</span>dev</a>
+  <nav aria-label="ページ内ナビゲーション"><a href="#work">WORK</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+</header>
+<main id="home" class="shell">
+  <section class="hero" aria-labelledby="intro">
+    <div>
+      <p class="eyebrow"><span class="indicator"></span> REN SATO / SOFTWARE ENGINEER</p>
+      <h1 id="intro">つくる。<br><span>使い続けられる</span><br>ものを。</h1>
+      <p class="intro">佐藤レン。Webアプリから運用基盤まで、<br class="wide">日々の仕事を少し楽にする仕組みをつくります。</p>
+      <div class="actions"><a class="button primary" href="#work">制作例を見る</a><a class="button" href="#contact">連絡先</a></div>
+    </div>
+    <div class="terminal" aria-label="プロフィールを表示するターミナルのイメージ">
+      <div class="terminal-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>ren@localhost</span></div>
+      <div class="terminal-content">
+        <p><span class="accent">$</span> cat engineer.json</p>
+        <pre>{
+  <span class="key">"name"</span>: <span class="value">"Ren Sato"</span>,
+  <span class="key">"role"</span>: <span class="value">"Software Engineer"</span>,
+  <span class="key">"focus"</span>: [
+    <span class="value">"Web Applications"</span>,
+    <span class="value">"APIs &amp; Automation"</span>,
+    <span class="value">"Observability"</span>
+  ]
+}</pre>
+        <p><span class="accent">$</span> <span class="cursor" aria-hidden="true"></span></p>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="section">
+    <p class="eyebrow">SELECTED WORK</p>
+    <h2>制作例</h2>
+    <p class="muted">設計・実装の考え方を紹介する架空のプロジェクトです。</p>
+    <div class="projects">
+      <article>
+        <div class="preview pulse" aria-hidden="true"><div class="mini"><span>SERVICE HEALTH</span><b>API latency</b><div class="bars"><i style="--h:27%"></i><i style="--h:46%"></i><i style="--h:39%"></i><i style="--h:69%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:65%"></i><i style="--h:91%"></i><i style="--h:76%"></i><i style="--h:81%"></i><i style="--h:58%"></i><i style="--h:69%"></i></div></div></div>
+        <div class="project-copy"><p class="eyebrow">OBSERVABILITY</p><h3>Pulseboard</h3><p>複数のAPIの応答時間とエラー率を一画面にまとめる運用ダッシュボード。</p><details><summary>設計のポイント</summary><p>サービスごとに時系列を切り替え、エラーが増えた時間帯と応答時間を同じ軸で比較できる構成です。</p></details><ul class="tags" aria-label="使用技術"><li>TypeScript</li><li>React</li><li>PostgreSQL</li></ul></div>
+      </article>
+      <article>
+        <div class="preview relay" aria-hidden="true"><div class="mini"><span>JOB QUEUE</span><b>Recent deliveries</b><div class="jobs"><p>invoice.created <em>Delivered</em></p><p>report.generated <em>Delivered</em></p><p>export.requested <em>Retrying</em></p></div></div></div>
+        <div class="project-copy"><p class="eyebrow">BACKEND &amp; AUTOMATION</p><h3>Relay</h3><p>配信に失敗したWebhookを再試行し、処理履歴を追えるジョブ管理ツール。</p><details><summary>設計のポイント</summary><p>イベントIDで重複処理を防ぎ、配信履歴に試行回数と次回の予定時刻を残す設計です。</p></details><ul class="tags" aria-label="使用技術"><li>Go</li><li>Redis</li><li>Docker</li></ul></div>
+      </article>
+    </div>
+  </section>
+  <section id="about" class="section split">
+    <div><p class="eyebrow">ABOUT</p><h2>設計から運用まで</h2></div>
+    <div><p>利用者がどこで時間を取られているかを整理するところから始めます。小さく実装して使い方を確かめ、運用時にはログや指標を見ながら改善します。</p><ul class="tags"><li>Webフロントエンド</li><li>API設計</li><li>業務自動化</li><li>運用改善</li></ul></div>
+  </section>
+  <section id="contact" class="section contact">
+    <p class="eyebrow">CONTACT</p><h2>開発のご相談</h2>
+    <p>作りたいものや、いま困っていることをお聞かせください。</p>
+    <p class="address">hello@example.com <span class="muted">（サンプル）</span></p>
+  </section>
+</main>
+<footer class="shell footer"><a class="brand" href="#home"><span class="mark">&gt;_</span> ren<span class="accent">.</span>dev</a><p>サンプルポートフォリオ</p></footer>
+</body>
+</html>

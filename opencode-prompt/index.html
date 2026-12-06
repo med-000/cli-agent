@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>佐藤海斗 — Design Engineer / Tokyo</title>
+  <meta name="description" content="フロントエンドからインフラまで。複雑さを静かな体験に変える、東京のデザインエンジニア 佐藤海斗のポートフォリオ。">
+  <meta name="theme-color" content="#07080a">
+  <meta property="og:title" content="佐藤海斗 — Design Engineer / Tokyo">
+  <meta property="og:description" content="複雑さを、静かな体験に。プロダクトの全体像を捉えて実装するエンジニアのポートフォリオ。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+JP:wght@300;400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor cursor-dot" aria-hidden="true"></div>
+  <div class="cursor cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="佐藤海斗 トップへ">
+        <span class="brand-mark">KS</span><span class="brand-dot">.</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="メインナビゲーション">
+        <a href="#about"><span>About</span><em>01</em></a>
+        <a href="#skills"><span>Skills</span><em>02</em></a>
+        <a href="#works"><span>Works</span><em>03</em></a>
+        <a href="#process"><span>Process</span><em>04</em></a>
+        <a href="#contact"><span>Contact</span><em>06</em></a>
+        <a class="nav-mobile-cta" href="#contact">仕事を相談する <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="#contact">相談する <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="hero-grid"></span>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="eyebrow" data-reveal>
+          <span class="status-dot" aria-hidden="true"></span>
+          Open for select projects — 2026
+        </p>
+
+        <div class="hero-grid-layout">
+          <h1 class="hero-title" id="hero-title">
+            <span class="line"><span>複雑さを、</span></span>
+            <span class="line"><span class="accent">静かな体験</span><span>に。</span></span>
+          </h1>
+
+          <aside class="terminal" data-reveal style="--d:.45s" aria-label="プロフィール端末">
+            <div class="terminal-bar">
+              <span></span><span></span><span></span>
+              <em>kaito@studio ~ %</em>
+            </div>
+            <div class="terminal-body">
+              <p><span class="t-prompt">$</span> whoami</p>
+              <p class="t-out">kaito_sato — design engineer</p>
+              <p><span class="t-prompt">$</span> stack</p>
+              <p class="t-out">typescript · go · aws</p>
+              <p><span class="t-prompt">$</span> focus</p>
+              <p class="t-out">shipping calm software</p>
+              <p><span class="t-prompt">$</span> status</p>
+              <p class="t-out t-status"><span class="pulse" aria-hidden="true"></span> available — <span id="jst-clock">--:--</span> JST</p>
+            </div>
+            <div class="terminal-foot">
+              <span>Tokyo, Japan</span>
+              <span>8 yrs</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-foot">
+          <p class="hero-lead" data-reveal style="--d:.2s">
+            フロントエンド、バックエンド、インフラ。領域をまたいで考え、プロダクトの核心を最短で形にする。東京を拠点に、プロダクトチームと並走するエンジニアです。
+          </p>
+          <div class="hero-cta" data-reveal style="--d:.3s">
+            <a class="btn btn-primary magnetic" href="#contact">仕事を相談する <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#works">実績を見る <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-meta" data-reveal style="--d:.4s">
+          <span>Tokyo / Full remote</span>
+          <span>Design engineering</span>
+          <span>TypeScript · Go · AWS</span>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Product Engineering</span><i>✦</i>
+            <span>Design Systems</span><i>✦</i>
+            <span>Web Performance</span><i>✦</i>
+            <span>Cloud Architecture</span><i>✦</i>
+            <span>Motion &amp; Interaction</span><i>✦</i>
+            <span>Open Source</span><i>✦</i>
+          </div>
+          <div class="marquee-group">
+            <span>Product Engineering</span><i>✦</i>
+            <span>Design Systems</span><i>✦</i>
+            <span>Web Performance</span><i>✦</i>
+            <span>Cloud Architecture</span><i>✦</i>
+            <span>Motion &amp; Interaction</span><i>✦</i>
+            <span>Open Source</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="実績数値">
+      <div class="container stats-grid">
+        <div class="stat" data-reveal>
+          <span class="stat-value" data-count="8" data-suffix="+">0</span>
+          <span class="stat-label">年の実務経験</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.08s">
+          <span class="stat-value" data-count="42">0</span>
+          <span class="stat-label">携わったプロダクト</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.16s">
+          <span class="stat-value" data-count="1.2" data-decimals="1" data-suffix="k">0</span>
+          <span class="stat-label">GitHub stars</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.24s">
+          <span class="stat-value" data-count="12" data-suffix="+">0</span>
+          <span class="stat-label">登壇・執筆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag"><i>01</i> About</span>
+          <h2 class="section-title" id="about-title">つくる前に、<span class="serif">考える。</span></h2>
+        </div>
+
+        <p class="statement" data-reveal>
+          コードを書く前に、<br class="sp-only">なぜつくるのかを。
+        </p>
+
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p>はじめまして、佐藤海斗です。Web のフロントエンドからクラウドインフラまで、プロダクトの全体像を捉えて実装するエンジニアです。スタートアップの 0→1 から、数千人規模のプロダクト改善まで、一貫して「使う人の時間を奪わない」設計を大切にしています。</p>
+            <p>デザイナーと肩を並べて Figma を開き、必要ならインフラの設計図も引く。翻訳者ではなく、同じ言葉で話せるパートナーでありたいと思っています。</p>
+            <p class="about-sign">Kaito Sato <span>— Tokyo, Japan</span></p>
+          </div>
+
+          <dl class="facts" data-reveal style="--d:.12s">
+            <div><dt>Name</dt><dd>佐藤 海斗 / Kaito Sato</dd></div>
+            <div><dt>Role</dt><dd>Design Engineer / Full-stack</dd></div>
+            <div><dt>Base</dt><dd>東京 → フルリモート可</dd></div>
+            <div><dt>Since</dt><dd>2018 —</dd></div>
+            <div><dt>Mail</dt><dd><a href="mailto:hello@kaito-sato.dev">hello@kaito-sato.dev</a></dd></div>
+          </dl>
+        </div>
+
+        <div class="principles">
+          <article class="principle" data-reveal>
+            <span class="principle-num">01</span>
+            <h3>速度より、方向性。</h3>
+            <p>何を作らないかを決めることが、一番速い近道。手を動かす前に、問いを揃えます。</p>
+          </article>
+          <article class="principle" data-reveal style="--d:.08s">
+            <span class="principle-num">02</span>
+            <h3>コードは、チームの資産。</h3>
+            <p>半年後の誰かが読めること。それが品質の定義だと考え、命名と境界に時間を使います。</p>
+          </article>
+          <article class="principle" data-reveal style="--d:.16s">
+            <span class="principle-num">03</span>
+            <h3>デザインは、仕様である。</h3>
+            <p>見た目と挙動を分けない。余白、速度、エラー文まで含めて体験として実装します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag"><i>02</i> Skills</span>
+          <h2 class="section-title" id="skills-title">道具は、<span class="serif">目的のために。</span></h2>
+          <p class="section-lead">技術選定は流行ではなく、制約と寿命で決めます。横断的に触れるからこそ、最適なバランスを提案できます。</p>
+        </div>
+
+        <div class="skills-wrap" data-reveal style="--d:.1s">
+          <div class="skills-main">
+            <div class="tabs" role="tablist" aria-label="スキルカテゴリ">
+            <button class="tab is-active" role="tab" id="tab-frontend" aria-selected="true" aria-controls="panel-frontend" type="button">Frontend</button>
+            <button class="tab" role="tab" id="tab-backend" aria-selected="false" aria-controls="panel-backend" tabindex="-1" type="button">Backend</button>
+            <button class="tab" role="tab" id="tab-infra" aria-selected="false" aria-controls="panel-infra" tabindex="-1" type="button">Infrastructure</button>
+            <button class="tab" role="tab" id="tab-craft" aria-selected="false" aria-controls="panel-craft" tabindex="-1" type="button">Craft</button>
+          </div>
+
+          <div class="skill-panels">
+            <div class="skill-panel is-on" role="tabpanel" id="panel-frontend" aria-labelledby="tab-frontend" tabindex="0">
+              <div class="skill-panel-head">
+                <span class="skill-panel-index">01 / 04</span>
+                <p>プロダクトの顔をつくる領域。速さと手触りの両立を重視します。</p>
+              </div>
+              <div class="skill-list">
+                <div class="skill"><div class="skill-top"><span>TypeScript</span><em>95</em></div><div class="bar"><span style="--level:95%;--d:.05s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>React / Next.js</span><em>94</em></div><div class="bar"><span style="--level:94%;--d:.1s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>SvelteKit</span><em>84</em></div><div class="bar"><span style="--level:84%;--d:.15s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Tailwind CSS</span><em>92</em></div><div class="bar"><span style="--level:92%;--d:.2s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Three.js / WebGL</span><em>76</em></div><div class="bar"><span style="--level:76%;--d:.25s"></span></div></div>
+              </div>
+            </div>
+
+            <div class="skill-panel" role="tabpanel" id="panel-backend" aria-labelledby="tab-backend" tabindex="0" hidden>
+              <div class="skill-panel-head">
+                <span class="skill-panel-index">02 / 04</span>
+                <p>ドメインを正しくモデリングし、壊れにくい API を設計します。</p>
+              </div>
+              <div class="skill-list">
+                <div class="skill"><div class="skill-top"><span>Go</span><em>90</em></div><div class="bar"><span style="--level:90%;--d:.05s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Node.js</span><em>92</em></div><div class="bar"><span style="--level:92%;--d:.1s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Rust</span><em>68</em></div><div class="bar"><span style="--level:68%;--d:.15s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>PostgreSQL</span><em>88</em></div><div class="bar"><span style="--level:88%;--d:.2s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>GraphQL</span><em>84</em></div><div class="bar"><span style="--level:84%;--d:.25s"></span></div></div>
+              </div>
+            </div>
+
+            <div class="skill-panel" role="tabpanel" id="panel-infra" aria-labelledby="tab-infra" tabindex="0" hidden>
+              <div class="skill-panel-head">
+                <span class="skill-panel-index">03 / 04</span>
+                <p>運用まで見据えた構成を、コードとして管理します。</p>
+              </div>
+              <div class="skill-list">
+                <div class="skill"><div class="skill-top"><span>AWS</span><em>90</em></div><div class="bar"><span style="--level:90%;--d:.05s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Terraform</span><em>86</em></div><div class="bar"><span style="--level:86%;--d:.1s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Docker</span><em>92</em></div><div class="bar"><span style="--level:92%;--d:.15s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Kubernetes</span><em>78</em></div><div class="bar"><span style="--level:78%;--d:.2s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>GitHub Actions</span><em>90</em></div><div class="bar"><span style="--level:90%;--d:.25s"></span></div></div>
+              </div>
+            </div>
+
+            <div class="skill-panel" role="tabpanel" id="panel-craft" aria-labelledby="tab-craft" tabindex="0" hidden>
+              <div class="skill-panel-head">
+                <span class="skill-panel-index">04 / 04</span>
+                <p>エンジニアリングの外側にある、体験の質を支える領域。</p>
+              </div>
+              <div class="skill-list">
+                <div class="skill"><div class="skill-top"><span>UI / UX Design</span><em>86</em></div><div class="bar"><span style="--level:86%;--d:.05s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Design System</span><em>92</em></div><div class="bar"><span style="--level:92%;--d:.1s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Motion Design</span><em>84</em></div><div class="bar"><span style="--level:84%;--d:.15s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Accessibility</span><em>88</em></div><div class="bar"><span style="--level:88%;--d:.2s"></span></div></div>
+                <div class="skill"><div class="skill-top"><span>Technical Writing</span><em>80</em></div><div class="bar"><span style="--level:80%;--d:.25s"></span></div></div>
+              </div>
+            </div>
+          </div>
+          </div>
+
+          <aside class="skills-aside">
+            <p class="aside-label">Toolbox</p>
+            <ul class="tool-list">
+              <li>Figma</li><li>Storybook</li><li>Vitest</li><li>Playwright</li>
+              <li>Prisma</li><li>Redis</li><li>Cloudflare</li><li>Sentry</li><li>Linear</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORKS ============ -->
+    <section class="section works" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag"><i>03</i> Selected Works</span>
+          <h2 class="section-title" id="works-title">静かに、<span class="serif">強いプロダクト。</span></h2>
+          <p class="section-lead">数字は結果の一部。大切にしているのは、使う人の毎日が少し静かになることです。</p>
+        </div>
+
+        <div class="works-grid">
+          <article class="work-featured" data-reveal>
+            <button class="work-card" type="button" data-project="aster" aria-haspopup="dialog">
+              <span class="work-art art-aster" aria-hidden="true">
+                <span class="art-letter">A.</span>
+                <span class="art-chip">Analytics / 2025</span>
+                <span class="art-spark">✦</span>
+              </span>
+              <span class="work-info">
+                <span class="work-topline"><span>01 — SaaS</span><span class="work-open" aria-hidden="true">↗</span></span>
+                <span class="work-title">Aster</span>
+                <span class="work-sub">複雑なデータを、判断できる体験に。</span>
+                <span class="work-desc">マルチテナントの分析 SaaS で、フロントエンド基盤とデザインシステムをゼロから設計。</span>
+                <span class="work-tags"><span>Next.js</span><span>Go</span><span>BigQuery</span></span>
+                <span class="work-metrics">
+                  <span><b>1.2s</b> LCP</span>
+                  <span><b>+38%</b> Activation</span>
+                </span>
+              </span>
+            </button>
+          </article>
+
+          <article class="work-item" data-reveal style="--d:.08s">
+            <button class="work-card" type="button" data-project="kome" aria-haspopup="dialog">
+              <span class="work-art art-kome" aria-hidden="true">
+                <span class="art-letter">K.</span>
+                <span class="art-chip">Live / 2024</span>
+                <span class="art-spark">◐</span>
+              </span>
+              <span class="work-info">
+                <span class="work-topline"><span>02 — Streaming</span><span class="work-open" aria-hidden="true">↗</span></span>
+                <span class="work-title">Kome</span>
+                <span class="work-sub">5万人が同時に集まる、ライブ配信基盤。</span>
+                <span class="work-tags"><span>Go</span><span>WebRTC</span><span>Kubernetes</span></span>
+                <span class="work-metrics"><span><b>50k</b> concurrent</span><span><b>180ms</b> latency</span></span>
+              </span>
+            </button>
+          </article>
+
+          <article class="work-item" data-reveal style="--d:.16s">
+            <button class="work-card" type="button" data-project="lumen" aria-haspopup="dialog">
+              <span class="work-art art-lumen" aria-hidden="true">
+                <span class="art-letter">L.</span>
+                <span class="art-chip">Healthcare / 2024</span>
+                <span class="art-spark">✳</span>
+              </span>
+              <span class="work-info">
+                <span class="work-topline"><span>03 — Mobile</span><span class="work-open" aria-hidden="true">↗</span></span>
+                <span class="work-title">Lumen</span>
+                <span class="work-sub">予約の不安を取り除く、医療予約の再設計。</span>
+                <span class="work-tags"><span>React Native</span><span>Node.js</span><span>Design</span></span>
+                <span class="work-metrics"><span><b>+22%</b> 予約完了</span><span><b>4.8</b> App rating</span></span>
+              </span>
+            </button>
+          </article>
+        </div>
+
+        <button class="oss-strip" type="button" data-project="atlas" aria-haspopup="dialog" data-reveal style="--d:.1s">
+          <span class="oss-mark" aria-hidden="true">{ }</span>
+          <span class="oss-body">
+            <span class="oss-label">Open Source — atlas.dev</span>
+            <span class="oss-title">チームの速度を上げる、小さなデザインシステム。</span>
+          </span>
+          <span class="oss-stats"><b>1.2k</b> stars <i>·</i> <b>30</b> contributors</span>
+          <span class="oss-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag"><i>04</i> Process</span>
+          <h2 class="section-title" id="process-title">出してから、<span class="serif">学ぶ。</span></h2>
+          <p class="section-lead">大きな設計と小さなリリースを往復しながら、確度を上げていきます。</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step" data-reveal>
+            <span class="process-num">01</span>
+            <h3>Discover<span>発見</span></h3>
+            <p>課題の輪郭を、一緒に描く。ユーザーインタビュー、現状分析、技術調査。</p>
+            <ul><li>Interview</li><li>Audit</li><li>Tech spike</li></ul>
+          </li>
+          <li class="process-step" data-reveal style="--d:.08s">
+            <span class="process-num">02</span>
+            <h3>Design<span>設計</span></h3>
+            <p>動く設計図をつくる。プロトタイプとアーキテクチャを同時に検証。</p>
+            <ul><li>Prototype</li><li>Architecture</li><li>Roadmap</li></ul>
+          </li>
+          <li class="process-step" data-reveal style="--d:.16s">
+            <span class="process-num">03</span>
+            <h3>Build<span>実装</span></h3>
+            <p>小さく出して、早く学ぶ。2週間単位のリリースで、価値を継続的に届ける。</p>
+            <ul><li>MVP</li><li>Design system</li><li>CI/CD</li></ul>
+          </li>
+          <li class="process-step" data-reveal style="--d:.24s">
+            <span class="process-num">04</span>
+            <h3>Evolve<span>改善</span></h3>
+            <p>出した後が、本番。計測と対話から、体験を磨き続ける。</p>
+            <ul><li>Analytics</li><li>A/B test</li><li>Handover</li></ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ VOICES ============ -->
+    <section class="section voices" id="voices" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-tag"><i>05</i> Voices</span>
+          <h2 class="section-title" id="voices-title">一緒に働いた<span class="serif">人たち。</span></h2>
+        </div>
+
+        <div class="voice-grid">
+          <figure class="voice" data-reveal>
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote>仕様の一段上から考えてくれる。デザインの意図を汲んだ実装が返ってくるので、レビューが本当に速い。一緒に作っていて、安心できる相手です。</blockquote>
+            <figcaption>
+              <span class="avatar avatar-a" aria-hidden="true">MI</span>
+              <span><b>Maya Ito</b><small>Product Designer — Fintech</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="voice" data-reveal style="--d:.1s">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote>インフラまで含めて一人で見られるので、意思決定がとにかく速い。採用したくても、本人が独立したいと言うので諦めました。</blockquote>
+            <figcaption>
+              <span class="avatar avatar-b" aria-hidden="true">RT</span>
+              <span><b>Ren Takahashi</b><small>CTO — SaaS Startup</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel" data-reveal>
+          <div class="contact-glow" aria-hidden="true"></div>
+          <div class="contact-inner">
+            <div class="contact-main">
+              <span class="section-tag"><i>06</i> Contact</span>
+              <h2 class="contact-title" id="contact-title">静かに、強く。<br><span class="serif">一緒につくる。</span></h2>
+              <p class="contact-lead">新規プロジェクトのご相談は、メールまたは X の DM から。1週間以内に、必ずお返事します。</p>
+
+              <div class="contact-email-row">
+                <a class="contact-email" href="mailto:hello@kaito-sato.dev">hello@kaito-sato.dev</a>
+                <button class="copy-btn" type="button" data-copy="hello@kaito-sato.dev" aria-label="メールアドレスをコピー">コピー</button>
+              </div>
+              <p class="copy-status" role="status" aria-live="polite"></p>
+
+              <div class="availability">
+                <span class="status-dot" aria-hidden="true"></span>
+                2026年 Q1 から新規案件を受付中 — 残り 1 枠
+              </div>
+            </div>
+
+            <div class="contact-side">
+              <p class="aside-label">Elsewhere</p>
+              <ul class="social-list">
+                <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer"><span>X / Twitter</span><span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a></li>
+                <li><a href="mailto:hello@kaito-sato.dev"><span>Email</span><span aria-hidden="true">↗</span></a></li>
+              </ul>
+              <p class="contact-note">国内外のリモート可。スポット相談（1時間）も受け付けています。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="トップへ戻る">
+        <span class="brand-mark">KS</span><span class="brand-dot">.</span>
+      </a>
+      <p class="footer-note">Designed &amp; built from scratch — just HTML, CSS, and a little JavaScript.</p>
+      <div class="footer-meta">
+        <span>© <span id="year">2026</span> Kaito Sato</span>
+        <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DIALOG ============ -->
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="閉じる">×</button>
+      <div class="dialog-content"></div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
