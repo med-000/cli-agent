@@ -2,6 +2,12 @@
 
 エンジニアの個人ポートフォリオサイトを題材にした、3 つの作例をまとめたリポジトリです。それぞれローカルで開いて、デザインや実装を見比べられます。
 
+## 公開デモ
+
+- [agy-prompt](https://med-000.github.io/cli-agent/agy-prompt/)（問い合わせフォームは入力確認まで）
+- [codex-prompt](https://med-000.github.io/cli-agent/codex-prompt/)
+- [opencode-prompt](https://med-000.github.io/cli-agent/opencode-prompt/)
+
 ## ローカルで見る
 
 リポジトリのルートで、見たい作例のコマンドを実行します。

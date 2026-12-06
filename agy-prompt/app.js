@@ -682,6 +682,13 @@ function init() {
       return;
     }
 
+    if (form.hasAttribute("data-demo")) {
+      feedback.textContent = state.lang === "ja"
+        ? "入力内容を確認しました。このフォームは公開デモです。"
+        : "Input checked. This form is a public demo.";
+      return;
+    }
+
     const payload = { scope: state.scope, name, email, message };
     try {
       const res = await fetch("/api/inquiry", {
